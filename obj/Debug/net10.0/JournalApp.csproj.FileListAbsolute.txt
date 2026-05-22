@@ -1,0 +1,14 @@
+C:\Users\ADMIN\Downloads\JournalApp\bin\Debug\net10.0\JournalApp.exe
+C:\Users\ADMIN\Downloads\JournalApp\bin\Debug\net10.0\JournalApp.deps.json
+C:\Users\ADMIN\Downloads\JournalApp\bin\Debug\net10.0\JournalApp.runtimeconfig.json
+C:\Users\ADMIN\Downloads\JournalApp\bin\Debug\net10.0\JournalApp.dll
+C:\Users\ADMIN\Downloads\JournalApp\bin\Debug\net10.0\JournalApp.pdb
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\JournalApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\JournalApp.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\JournalApp.AssemblyInfo.cs
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\JournalApp.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\JournalApp.dll
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\refint\JournalApp.dll
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\JournalApp.pdb
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\JournalApp.genruntimeconfig.cache
+C:\Users\ADMIN\Downloads\JournalApp\obj\Debug\net10.0\ref\JournalApp.dll
